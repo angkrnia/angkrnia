@@ -1,6 +1,6 @@
-### Halo semua! 👋
+### Halo! 👋
 
-Gue **Angga** – fullstack dev.  
+Gue **Angga Kurnia** – fullstack dev.  
 
 ---
 
