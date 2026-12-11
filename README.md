@@ -25,7 +25,7 @@ Gue **Angga Kurnia** – fullstack dev.
 ### 🌍 Sosial Media
 <p align="left">
   <a href="https://www.linkedin.com/in/angkrnia/"><img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-  <a href="https://github.com/angkrnia"><img src="https://img.shields.io/badge/GitHub-black?style=for-the-badge&logo=github"></a>
   <a href="https://x.com/angkrnia"><img src="https://img.shields.io/badge/X-blue?style=for-the-badge&logo=x"></a>
+  <a href="https://instagram.com/angkrnia"><img src="https://img.shields.io/badge/instagram-blue?style=for-the-badge&logo=instagram"></a>
   <a href="https://www.threads.com/@angkrnia"><img src="https://img.shields.io/badge/Threads-blue?style=for-the-badge&logo=threads"></a>
 </p>
